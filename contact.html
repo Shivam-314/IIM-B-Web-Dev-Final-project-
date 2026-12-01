@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Booking | The Bakery &amp; Cafe, Ratlam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./images/logo.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="./images/logo.png" alt="The Bakery & Cafe Maple Logo" class="site-logo">
+                <span class="brand-name">the bakery</span>
+                <span class="brand-location">New Road • Ratlam</span>
+            </a>
+            <button type="button" id="menu-toggle-btn" class="menu-toggle">Menu</button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul class="nav-links" id="nav-links-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu &amp; Prices</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-intro">
+                    <p class="eyebrow">Custom Cakes • Party Zone • Table Bookings</p>
+                    <h1>Plan Your Visit or Celebration</h1>
+                    <p>Tell us what you are celebrating. Send a custom cake request, reserve the private party zone for 80–100 guests, or ask a general question about the cafe.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <form class="inquiry-form">
+                        <h2>Send Us an Inquiry</h2>
+                        <p class="form-intro">Fill in the details below. Your inquiry will be confirmed directly on this page, or call/WhatsApp us for same-day orders.</p>
+
+                        <div class="form-field">
+                            <label class="form-label" for="full-name">Full Name</label>
+                            <input class="text-input" type="text" id="full-name" name="full_name" required minlength="2" placeholder="Your full name">
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="mobile-number">Mobile / WhatsApp Number</label>
+                            <input class="text-input" type="text" id="mobile-number" name="mobile_number" required minlength="10" maxlength="10" placeholder="10-digit number">
+                        </div>
+
+                        <div class="form-field">
+                            <p class="field-label">Inquiry Type</p>
+                            <div class="radio-row">
+                                <label class="radio-option"><input type="radio" name="inquiry_type" value="2-Hour Custom Cake" checked> 2-Hour Custom Cake</label>
+                                <label class="radio-option"><input type="radio" name="inquiry_type" value="Party Zone Booking (80-100 Guests)"> Party Zone Booking</label>
+                                <label class="radio-option"><input type="radio" name="inquiry_type" value="Table / General Inquiry"> Table / General Inquiry</label>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="preferred-date">Preferred Date</label>
+                            <input class="text-input" type="text" id="preferred-date" name="preferred_date" required placeholder="DD/MM/YYYY">
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="guests">Cake Weight (Kg) or Guest Count</label>
+                            <input class="text-input" type="number" id="guests" name="cake_weight_or_guests" min="1" max="150" placeholder="e.g. 1 Kg cake or 80 guests">
+                        </div>
+
+                        <div class="form-field">
+                            <label class="form-label" for="flavor">Flavour or Special Request</label>
+                            <input class="text-input" type="text" id="flavor" name="flavor_or_request" maxlength="120" placeholder="Blueberry, chocolate truffle, theme, message on cake...">
+                        </div>
+
+                        <div class="form-field">
+                            <label class="checkbox-option">
+                                <input type="checkbox" id="confirm-box" name="confirmation" required>
+                                <span>I confirm these details are correct and understand the team will call or message to finalise availability and price.</span>
+                            </label>
+                        </div>
+
+                        <button type="button" id="inquiry-submit-btn" class="btn btn-blush">Send Inquiry</button>
+                        <p id="form-feedback" class="form-feedback">Fields marked required must be completed before sending.</p>
+                    </form>
+
+                    <div class="info-card">
+                        <h2>Visit Us on New Road</h2>
+                        <p class="info-intro">Find us opposite Agrawal Sweets, near Ratlam Plaza. Walk in for cakes, coffee or a table with friends.</p>
+
+                        <div class="info-block">
+                            <h3>Address</h3>
+                            <p>New Road, Opposite Agrawal Sweets (near Ratlam Plaza), Ratlam, Madhya Pradesh – 457001.</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Opening Hours</h3>
+                            <p>10:30 AM – 11:00 PM<br>Open all 7 days</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Call or WhatsApp</h3>
+                            <p><a href="tel:+919826903932">9826903932</a><br>
+                            <a href="tel:+919039172727">9039172727</a></p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Find the Cafe</h3>
+                            <p>Open the map link below for directions to The Bakery &amp; Cafe on New Road, Ratlam.</p>
+                        </div>
+
+                        <a href="https://maps.google.com/?q=The+Bakery+Cafe+Maple+New+Road+Ratlam" target="_blank" class="btn btn-lavender">Open Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./images/logo.png" alt="The Bakery & Cafe Maple Logo" class="site-logo">
+                        <p class="footer-brand-name">the bakery</p>
+                    </div>
+                    <p>New Road, Opposite Agrawal Sweets,<br>near Ratlam Plaza, Ratlam,<br>Madhya Pradesh – 457001.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Visit &amp; Call</h3>
+                    <p>Open daily: 10:30 AM – 11:00 PM<br>
+                    <a href="tel:+919826903932">9826903932</a><br>
+                    <a href="tel:+919039172727">9039172727</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu &amp; Prices</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="https://www.instagram.com/thebakerycafe_ratlam/" target="_blank">@thebakerycafe_ratlam</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-bottom">The Bakery &amp; Cafe, New Road, Ratlam • A 20-year hospitality legacy by Chetan Kothari.</p>
+        </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top">Back to Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

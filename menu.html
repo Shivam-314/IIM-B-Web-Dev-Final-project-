@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu &amp; Prices | The Bakery &amp; Cafe, Ratlam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./images/logo.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <img src="./images/logo.png" alt="The Bakery & Cafe Maple Logo" class="site-logo">
+                <span class="brand-name">the bakery</span>
+                <span class="brand-location">New Road • Ratlam</span>
+            </a>
+            <button type="button" id="menu-toggle-btn" class="menu-toggle">Menu</button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul class="nav-links" id="nav-links-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu &amp; Prices</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container split-grid">
+                <div>
+                    <video class="reel-video" src="./videos/Video 1.mp4" muted loop controls poster="./images/blueberry.jpg">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="page-copy">
+                    <p class="eyebrow">Freshly Baked • All Day</p>
+                    <h1>Freshly Baked Cakes &amp; All-Day Cafe Menu</h1>
+                    <p>Explore more than 50 cake varieties, everyday pastries, and a full cafe kitchen — from the viral Blueberry Cheesecake to shakes, momos, pasta and pizza.</p>
+                    <ul class="feature-list">
+                        <li>Cakes and cheesecakes starting at ₹299</li>
+                        <li>Custom celebration cakes ready in 2 hours</li>
+                        <li>Eggless options available on request</li>
+                        <li>Dine-in cafe service from 10:30 AM to 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-intro">
+                    <p class="eyebrow">Find Your Favourite</p>
+                    <h2>Explore the Menu</h2>
+                </div>
+
+                <div class="filter-row">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="cakes">Cakes &amp; Cheesecakes</button>
+                    <button type="button" class="filter-btn" data-filter="pastries">Pastries &amp; Rusk</button>
+                    <button type="button" class="filter-btn" data-filter="cafe">Cafe Snacks &amp; Drinks</button>
+                </div>
+                <div class="menu-grid">
+                    <article class="menu-card" data-category="cakes">
+                        <img src="./images/blueberry.jpg" alt="Viral blueberry cheesecake with a blueberry topping" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <p class="menu-tag">Cakes &amp; Cheesecakes</p>
+                            <h3>Viral Blueberry Cheesecake</h3>
+                            <p>Our signature baked cheesecake with blueberry compote and a crumbly biscuit base.</p>
+                            <p class="menu-price">From ₹299</p>
+                            <a href="contact.html" class="text-link">Order / Enquire</a>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cakes">
+                        <img src="./images/vanilla-cake.jpg" alt="Classic cream celebration cake with fresh cream topping" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <p class="menu-tag">Cakes &amp; Cheesecakes</p>
+                            <h3>Classic Cream Celebration Cake</h3>
+                            <p>Light sponge, fresh cream and a clean finish — available in 0.5 Kg, 1 Kg and 2 Kg sizes.</p>
+                            <p class="menu-price">From ₹299</p>
+                            <a href="contact.html" class="text-link">Order / Enquire</a>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cakes">
+                        <img src="./images/chocolate-cake.jpg" alt="Belgian chocolate truffle cake with glossy ganache" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <p class="menu-tag">Cakes &amp; Cheesecakes</p>
+                            <h3>Belgian Chocolate Truffle Cake</h3>
+                            <p>Deep chocolate sponge layered with silky truffle ganache for a rich celebration centrepiece.</p>
+                            <p class="menu-price">From ₹449</p>
+                            <a href="contact.html" class="text-link">Order / Enquire</a>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="pastries">
+                        <img src="./images/red-velvet-cake.jpg" alt="Red velvet pastry with cream cheese frosting" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <p class="menu-tag">Pastries &amp; Rusk</p>
+                            <h3>Red Velvet Pastry</h3>
+                            <p>Soft red velvet sponge with a classic cream cheese frosting, sold fresh by the piece.</p>
+                            <p class="menu-price">Cafe counter price</p>
+                            <a href="contact.html" class="text-link">Order / Enquire</a>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cafe">
+                        <img src="./images/pasta.jpg" alt="White sauce pasta tossed with vegetables and herbs" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <p class="menu-tag">Cafe Snacks &amp; Drinks</p>
+                            <h3>White Sauce Pasta</h3>
+                            <p>Creamy white sauce pasta tossed with vegetables and herbs — a comfort-food favourite.</p>
+                            <p class="menu-price">Cafe menu price</p>
+                            <a href="contact.html" class="text-link">Order / Enquire</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./images/logo.png" alt="The Bakery & Cafe Maple Logo" class="site-logo">
+                        <p class="footer-brand-name">the bakery</p>
+                    </div>
+                    <p>New Road, Opposite Agrawal Sweets,<br>near Ratlam Plaza, Ratlam,<br>Madhya Pradesh – 457001.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Visit &amp; Call</h3>
+                    <p>Open daily: 10:30 AM – 11:00 PM<br>
+                    <a href="tel:+919826903932">9826903932</a><br>
+                    <a href="tel:+919039172727">9039172727</a></p>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu &amp; Prices</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="https://www.instagram.com/thebakerycafe_ratlam/" target="_blank">@thebakerycafe_ratlam</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-bottom">The Bakery &amp; Cafe, New Road, Ratlam • A 20-year hospitality legacy by Chetan Kothari.</p>
+        </div>
+    </footer>
+
+    <button type="button" id="back-to-top" class="back-to-top">Back to Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
